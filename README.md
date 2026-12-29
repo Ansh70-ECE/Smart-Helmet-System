@@ -147,3 +147,15 @@ The complete source code of the Smart Helmet System is available below:
 - Accident Detection and Emergency Response
 - Smart Transportation Systems
 
+## 17. Project Gallery
+
+### Smart Helmet System
+![Smart Helmet System Video](smart_helmet_video.mp4)
+
+### Helmet Unit
+![Helmet Unit](helmet_unit.png)
+
+### Bike Unit
+![Bike Unit](bike_unit.png)
+
+
