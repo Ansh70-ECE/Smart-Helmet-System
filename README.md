@@ -99,3 +99,15 @@ The current project is a working prototype that demonstrates helmet-based safety
 The project currently demonstrates the safety monitoring and supply cut-off mechanism using a DC motor.
 
 Actual motorcycle integration and GPS-based emergency location notification are planned as future developments.
+
+## 3. System Block Diagrams
+
+### 3.1 Helmet Unit Block Diagram
+
+![Helmet Unit Block Diagram](<img width="2142" height="1473" alt="helmet_unit_circuit" src="https://github.com/user-attachments/assets/c8cb705a-8d8a-4cc9-9410-5f37034f73b8" />
+)
+
+### 3.2 Bike Unit Block Diagram
+
+![Bike Unit Block Diagram](<img width="2193" height="1473" alt="bike_unit_circuit" src="https://github.com/user-attachments/assets/e1e30723-3b4c-4c34-9698-c1bb1841a658" />
+)
