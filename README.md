@@ -109,5 +109,4 @@ Actual motorcycle integration and GPS-based emergency location notification are 
 
 ### 3.2 Bike Unit Block Diagram
 
-![Bike Unit Block Diagram](<img width="2193" height="1473" alt="bike_unit_circuit" src="https://github.com/user-attachments/assets/e1e30723-3b4c-4c34-9698-c1bb1841a658" />
-)
+![Bike Unit Block Diagram](bike_unit_circuit.png)
