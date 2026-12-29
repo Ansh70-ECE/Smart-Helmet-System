@@ -158,4 +158,16 @@ The complete source code of the Smart Helmet System is available below:
 ### Bike Unit
 ![Bike Unit](bike_unit.png)
 
+## 18. Technologies Used
+
+- Embedded C / Arduino Programming
+- Microcontroller-based Embedded System
+- Sensor Interfacing
+- GSM Communication (SIM800L)
+- GPS Module Integration
+- Wireless Communication
+- Power Supply Management
+- Hardware Circuit Design and Testing
+
+
 
