@@ -130,3 +130,20 @@ The complete source code of the Smart Helmet System is available below:
 
 - [Helmet Unit Code](Code/Helmet-Sender.ino)
 - [Bike Unit Code](Code/Bike-Receiver.ino)
+
+## 15. Key Features
+
+- Helmet Wearing Detection
+- Smoke Detection using MQ-2 Sensor
+- Accident Detection using MPU6500
+- GPS Location Tracking
+- Emergency Alert through SIM800L GSM Module
+- Wireless Communication between Helmet Unit and Bike Unit
+- Bike Ignition Control
+
+## 16. Applications
+
+- Rider Safety Monitoring
+- Accident Detection and Emergency Response
+- Smart Transportation Systems
+
