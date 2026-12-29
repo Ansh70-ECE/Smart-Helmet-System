@@ -100,12 +100,25 @@ The project currently demonstrates the safety monitoring and supply cut-off mech
 
 Actual motorcycle integration and GPS-based emergency location notification are planned as future developments.
 
-## 3. System Block Diagrams
+## 11. System Block Diagrams
 
-### 3.1 Helmet Unit Block Diagram
+### 11.1 Helmet Unit Block Diagram
 
 ![Helmet Unit Block Diagram](helmet_unit_circuit.png)
 
-### 3.2 Bike Unit Block Diagram
+### 11.2 Bike Unit Block Diagram
 
 ![Bike Unit Block Diagram](bike_unit_circuit.png)
+
+
+## 12. Project Documentation
+
+This section contains the block diagrams of the Helmet Unit and Bike Unit, showing the overall architecture and functional organization of the Smart Helmet System.
+
+## 13. Project Status
+
+- Hardware Implementation: Completed
+- Helmet Unit: Completed
+- Bike Unit: Completed
+- System Integration: Completed
+- System Testing: Completed
